@@ -18,7 +18,7 @@ namespace ProyectoIntegrador.Formularios
 
         private void FrmMenuPrincipal_Load(object sender, EventArgs e)
         {
-            MessageBox.Show("Bienvenido al modulo de Solicitudes De Donaciones");
+            
         }
 
         private void btnAdopcion_Click(object sender, EventArgs e)
