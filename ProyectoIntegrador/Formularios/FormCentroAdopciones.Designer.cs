@@ -569,12 +569,14 @@
             // pictureBox4
             // 
             pictureBox4.BackColor = Color.White;
+            pictureBox4.Image = Properties.Resources.GATO_5;
             pictureBox4.Location = new Point(19, 15);
             pictureBox4.Name = "pictureBox4";
             pictureBox4.Size = new Size(220, 165);
             pictureBox4.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox4.TabIndex = 0;
             pictureBox4.TabStop = false;
+            pictureBox4.Click += pictureBox4_Click;
             // 
             // flowLayoutPanel5
             // 
@@ -621,6 +623,7 @@
             // pictureBox5
             // 
             pictureBox5.BackColor = Color.White;
+            pictureBox5.Image = Properties.Resources.GATO_6;
             pictureBox5.Location = new Point(19, 15);
             pictureBox5.Name = "pictureBox5";
             pictureBox5.Size = new Size(220, 165);
