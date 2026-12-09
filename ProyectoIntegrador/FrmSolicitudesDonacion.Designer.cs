@@ -154,7 +154,6 @@
             btnSolicitudesNuevas.TabIndex = 4;
             btnSolicitudesNuevas.Text = "Solicitudes Nuevas";
             btnSolicitudesNuevas.UseVisualStyleBackColor = true;
-            //btnSolicitudesNuevas.Click += btnSolicitudesNuevas_Click;
             // 
             // pnelMenu
             // 
@@ -217,7 +216,6 @@
             btnHistorial.TabIndex = 6;
             btnHistorial.Text = "Historial de Solicitudes";
             btnHistorial.UseVisualStyleBackColor = true;
-            //btnHistorial.Click += btnHistorial_Click;
             // 
             // btnListaDonantes
             // 
@@ -344,7 +342,6 @@
             lblCorreo.Size = new Size(156, 21);
             lblCorreo.TabIndex = 12;
             lblCorreo.Text = "Correo Electrónico";
-            lblCorreo.Click += label2_Click;
             // 
             // lblTelefono
             // 
@@ -434,7 +431,6 @@
             dtpFechaSolicitud.Name = "dtpFechaSolicitud";
             dtpFechaSolicitud.Size = new Size(224, 23);
             dtpFechaSolicitud.TabIndex = 3;
-            dtpFechaSolicitud.ValueChanged += dtpFechaSolicitud_ValueChanged;
             // 
             // cmbTipoSolicitud
             // 
@@ -572,7 +568,6 @@
             lblDescripcionDonacion.Size = new Size(150, 15);
             lblDescripcionDonacion.TabIndex = 10;
             lblDescripcionDonacion.Text = "Descripción de la donación";
-            lblDescripcionDonacion.Click += label1_Click;
             // 
             // dtpFechaDonacion
             // 
@@ -714,7 +709,6 @@
             btnAprobarSolicitud.TabIndex = 10;
             btnAprobarSolicitud.Text = "Aprobar";
             btnAprobarSolicitud.UseVisualStyleBackColor = false;
-            //btnAprobarSolicitud.Click += btnAprobarSolicitud_Click;
             // 
             // btnActualizarHistorial
             // 
@@ -744,7 +738,6 @@
             cmbFiltroEstado.Name = "cmbFiltroEstado";
             cmbFiltroEstado.Size = new Size(250, 23);
             cmbFiltroEstado.TabIndex = 7;
-            //cmbFiltroEstado.SelectedIndexChanged += cmbFiltroEstado_SelectedIndexChanged;
             // 
             // txtBuscarSolicitud
             // 
@@ -778,7 +771,6 @@
             lblObservacionAdmin.Size = new Size(300, 25);
             lblObservacionAdmin.TabIndex = 3;
             lblObservacionAdmin.Text = "Observación del Administrador";
-            lblObservacionAdmin.Click += lblObservacionAdministrador_Click;
             // 
             // lblFiltroEstado
             // 
@@ -797,7 +789,6 @@
             lblBuscarSolicitud.Size = new Size(220, 25);
             lblBuscarSolicitud.TabIndex = 1;
             lblBuscarSolicitud.Text = "Buscar Solicitante";
-            lblBuscarSolicitud.Click += lblSolicitante_Click;
             // 
             // lblTituloHistorial
             // 
@@ -960,7 +951,6 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.MidnightBlue;
             ClientSize = new Size(859, 641);
-            Controls.Add(pnlListaDonantes);
             Controls.Add(pnlTarjetaDonantes);
             Controls.Add(pnelSuperior);
             Controls.Add(pnlContenido);
@@ -969,6 +959,7 @@
             Controls.Add(pnlGestionDonaciones);
             Controls.Add(pnlNuevaSolicitud);
             Controls.Add(pnlHistorialSolicitudes);
+            Controls.Add(pnlListaDonantes);
             ForeColor = Color.White;
             Name = "FrmSolicitudes";
             StartPosition = FormStartPosition.CenterScreen;
@@ -1000,7 +991,53 @@
         }
 
         #endregion
-
+        private Label lblMarcaDonantes = new Label();
+        private Label lblSubtituloDonantes = new Label();
+        private Label lblPieDonantes = new Label();
+        private Label lblRegistroDonante = new Label();
+        private Label lblListadoDonantes = new Label();
+        private Label lblBuscarDonante = new Label();
+        private Label lblObligatorioDonante = new Label();
+        private Panel lineaDonantes = new Panel();
+        private Panel tarjetaRegistroDonante = new Panel();
+        private TextBox txtBuscarDonante = new TextBox();
+        private Panel[] tarjetasDonantes = new Panel[3];
+        private Label[] valoresDonantes = new Label[3];
+        private Label lblMarcaDonaciones = new Label();
+        private Label lblSubtituloDonaciones = new Label();
+        private Label lblPieDonaciones = new Label();
+        private Label lblRegistroDonacion = new Label();
+        private Label lblHistorialDonaciones = new Label();
+        private Label lblBuscarDonacion = new Label();
+        private Label lblFiltroDonacion = new Label();
+        private Label lblContadorDonacion = new Label();
+        private Panel lineaDonaciones = new Panel();
+        private Panel tarjetaRegistroDonacion = new Panel();
+        private TextBox txtBuscarDonacion = new TextBox();
+        private ComboBox cmbFiltroDonacion = new ComboBox();
+        private Panel[] tarjetasDonaciones = new Panel[4];
+        private Label[] valoresDonaciones = new Label[4];
+        private Label lblMarcaHistorial = new Label();
+        private Label lblSubtituloHistorial = new Label();
+        private Label lblPieHistorial = new Label();
+        private Label lblContadorObservacion = new Label();
+        private Panel lineaHistorial = new Panel();
+        private Panel[] tarjetasHistorial = new Panel[4];
+        private Label[] valoresHistorial = new Label[4];
+        private Panel tarjetaNuevaSolicitud = new Panel();
+        private Label lblMarcaSolicitud = new Label();
+        private Label lblSubtituloSolicitud = new Label();
+        private Label lblSeccionSolicitante = new Label();
+        private Label lblSeccionSolicitud = new Label();
+        private Label lblContadorDescripcion = new Label();
+        private Label lblCamposObligatorios = new Label();
+        private Label lblPieSolicitud = new Label();
+        private Panel lineaSolicitud = new Panel();
+        private Label lblMarcaMenu = new Label();
+        private Label lblTituloMenu = new Label();
+        private Label lblSubtituloMenu = new Label();
+        private Label lblPieMenu = new Label();
+        private Panel lineaMenu = new Panel();
         private Panel pnelSuperior;
         private Panel pnelMenu;
         private Panel pnlContenido;

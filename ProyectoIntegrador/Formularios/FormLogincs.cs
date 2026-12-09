@@ -48,10 +48,6 @@ namespace ProyectoIntegrador.Formularios
 
             if (autenticacion.ValidarUsuario(usuario, contrasena))
             {
-                MessageBox.Show("¡Bienvenido al sistema!",
-                    "Acceso correcto",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information);
                 FrmMenuPrincipal menuPrincipal = new FrmMenuPrincipal();
                 menuPrincipal.FormClosed += (sender, e) => this.Close();
                 menuPrincipal.Show();
