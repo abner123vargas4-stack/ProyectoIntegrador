@@ -569,12 +569,14 @@
             // pictureBox4
             // 
             pictureBox4.BackColor = Color.White;
+            pictureBox4.Image = Properties.Resources.GATO_5;
             pictureBox4.Location = new Point(19, 15);
             pictureBox4.Name = "pictureBox4";
             pictureBox4.Size = new Size(220, 165);
             pictureBox4.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox4.TabIndex = 0;
             pictureBox4.TabStop = false;
+            pictureBox4.Click += pictureBox4_Click;
             // 
             // flowLayoutPanel5
             // 
@@ -621,6 +623,7 @@
             // pictureBox5
             // 
             pictureBox5.BackColor = Color.White;
+            pictureBox5.Image = Properties.Resources.GATO_6;
             pictureBox5.Location = new Point(19, 15);
             pictureBox5.Name = "pictureBox5";
             pictureBox5.Size = new Size(220, 165);
@@ -673,6 +676,7 @@
             // pictureBox6
             // 
             pictureBox6.BackColor = Color.White;
+            pictureBox6.Image = Properties.Resources.amber_kipp_75715CVEJhI_unsplash;
             pictureBox6.Location = new Point(19, 15);
             pictureBox6.Name = "pictureBox6";
             pictureBox6.Size = new Size(220, 165);
@@ -725,6 +729,7 @@
             // pictureBox7
             // 
             pictureBox7.BackColor = Color.White;
+            pictureBox7.Image = Properties.Resources.andriyko_podilnyk_RCfi7vgJjUY_unsplash;
             pictureBox7.Location = new Point(19, 15);
             pictureBox7.Name = "pictureBox7";
             pictureBox7.Size = new Size(220, 165);
@@ -777,6 +782,7 @@
             // pictureBox8
             // 
             pictureBox8.BackColor = Color.White;
+            pictureBox8.Image = Properties.Resources.anton_kraev_TuU5tODcrzU_unsplash;
             pictureBox8.Location = new Point(19, 15);
             pictureBox8.Name = "pictureBox8";
             pictureBox8.Size = new Size(220, 165);
@@ -829,6 +835,7 @@
             // pictureBox9
             // 
             pictureBox9.BackColor = Color.White;
+            pictureBox9.Image = Properties.Resources.freddie_marriage_iYQC9xWMvw4_unsplash;
             pictureBox9.Location = new Point(19, 15);
             pictureBox9.Name = "pictureBox9";
             pictureBox9.Size = new Size(220, 165);
@@ -882,6 +889,7 @@
             // pictureBox10
             // 
             pictureBox10.BackColor = Color.White;
+            pictureBox10.Image = Properties.Resources.ash_edmonds_Co_hWX_XtEk_unsplash;
             pictureBox10.Location = new Point(19, 15);
             pictureBox10.Name = "pictureBox10";
             pictureBox10.Size = new Size(220, 165);
@@ -934,6 +942,7 @@
             // pictureBox11
             // 
             pictureBox11.BackColor = Color.White;
+            pictureBox11.Image = Properties.Resources.edgar_nKC772R_qog_unsplash;
             pictureBox11.Location = new Point(19, 15);
             pictureBox11.Name = "pictureBox11";
             pictureBox11.Size = new Size(220, 165);
@@ -986,6 +995,7 @@
             // pictureBox12
             // 
             pictureBox12.BackColor = Color.White;
+            pictureBox12.Image = Properties.Resources.kari_shea_FilM6ng7VGQ_unsplash;
             pictureBox12.Location = new Point(19, 15);
             pictureBox12.Name = "pictureBox12";
             pictureBox12.Size = new Size(220, 165);
@@ -1038,6 +1048,7 @@
             // pictureBox13
             // 
             pictureBox13.BackColor = Color.White;
+            pictureBox13.Image = Properties.Resources.koen_eijkelenboom_Qpjl_dXQrD8_unsplash;
             pictureBox13.Location = new Point(19, 15);
             pictureBox13.Name = "pictureBox13";
             pictureBox13.Size = new Size(220, 165);
@@ -1090,6 +1101,7 @@
             // pictureBox14
             // 
             pictureBox14.BackColor = Color.White;
+            pictureBox14.Image = Properties.Resources.long_ma_hxEAE88Onv0_unsplash;
             pictureBox14.Location = new Point(19, 15);
             pictureBox14.Name = "pictureBox14";
             pictureBox14.Size = new Size(220, 165);
@@ -1142,6 +1154,7 @@
             // pictureBox15
             // 
             pictureBox15.BackColor = Color.White;
+            pictureBox15.Image = Properties.Resources.matthew_larkin_bBHT2sePOnY_unsplash;
             pictureBox15.Location = new Point(19, 15);
             pictureBox15.Name = "pictureBox15";
             pictureBox15.Size = new Size(220, 165);
@@ -1194,6 +1207,7 @@
             // pictureBox16
             // 
             pictureBox16.BackColor = Color.White;
+            pictureBox16.Image = Properties.Resources.mike_stimpson_re6oXuTdMHQ_unsplash;
             pictureBox16.Location = new Point(19, 15);
             pictureBox16.Name = "pictureBox16";
             pictureBox16.Size = new Size(220, 165);
@@ -1246,6 +1260,7 @@
             // pictureBox17
             // 
             pictureBox17.BackColor = Color.White;
+            pictureBox17.Image = Properties.Resources.philippine_fitamant_KX33JWMtcDI_unsplash;
             pictureBox17.Location = new Point(19, 15);
             pictureBox17.Name = "pictureBox17";
             pictureBox17.Size = new Size(220, 165);
@@ -1298,6 +1313,7 @@
             // pictureBox18
             // 
             pictureBox18.BackColor = Color.White;
+            pictureBox18.Image = Properties.Resources.sandra_lind_niCN2DhTdlI_unsplash;
             pictureBox18.Location = new Point(19, 15);
             pictureBox18.Name = "pictureBox18";
             pictureBox18.Size = new Size(220, 165);
@@ -1350,6 +1366,7 @@
             // pictureBox19
             // 
             pictureBox19.BackColor = Color.White;
+            pictureBox19.Image = Properties.Resources.sergey_semin_ff6MD1lIMaQ_unsplash;
             pictureBox19.Location = new Point(19, 15);
             pictureBox19.Name = "pictureBox19";
             pictureBox19.Size = new Size(220, 165);
@@ -1402,6 +1419,7 @@
             // pictureBox20
             // 
             pictureBox20.BackColor = Color.White;
+            pictureBox20.Image = Properties.Resources.tobias_2KZfAwi_0W4_unsplash;
             pictureBox20.Location = new Point(19, 15);
             pictureBox20.Name = "pictureBox20";
             pictureBox20.Size = new Size(220, 165);
@@ -1454,6 +1472,7 @@
             // pictureBox21
             // 
             pictureBox21.BackColor = Color.White;
+            pictureBox21.Image = Properties.Resources.tran_mau_tri_tam__81lVsfM4gQ_unsplash;
             pictureBox21.Location = new Point(19, 15);
             pictureBox21.Name = "pictureBox21";
             pictureBox21.Size = new Size(220, 165);
@@ -1506,6 +1525,7 @@
             // pictureBox22
             // 
             pictureBox22.BackColor = Color.White;
+            pictureBox22.Image = Properties.Resources.tran_mau_tri_tam_FbhNdD1ow2g_unsplash;
             pictureBox22.Location = new Point(19, 15);
             pictureBox22.Name = "pictureBox22";
             pictureBox22.Size = new Size(220, 165);
@@ -1558,6 +1578,7 @@
             // pictureBox23
             // 
             pictureBox23.BackColor = Color.White;
+            pictureBox23.Image = Properties.Resources.tugce_besel_tfXfQiW8B2I_unsplash;
             pictureBox23.Location = new Point(19, 15);
             pictureBox23.Name = "pictureBox23";
             pictureBox23.Size = new Size(220, 165);

@@ -63,6 +63,46 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap amber_kipp_75715CVEJhI_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("amber-kipp-75715CVEJhI-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap andriyko_podilnyk_RCfi7vgJjUY_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("andriyko-podilnyk-RCfi7vgJjUY-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap anton_kraev_TuU5tODcrzU_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("anton-kraev-TuU5tODcrzU-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap ash_edmonds_Co_hWX_XtEk_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("ash-edmonds-Co_hWX_XtEk-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap clipboard_list {
             get {
                 object obj = ResourceManager.GetObject("clipboard-list", resourceCulture);
@@ -76,6 +116,26 @@ namespace ProyectoIntegrador.Properties {
         internal static System.Drawing.Bitmap clipboard_list__1_ {
             get {
                 object obj = ResourceManager.GetObject("clipboard-list (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap edgar_nKC772R_qog_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("edgar-nKC772R_qog-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap freddie_marriage_iYQC9xWMvw4_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("freddie-marriage-iYQC9xWMvw4-unsplash", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -123,9 +183,149 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap GATO_5 {
+            get {
+                object obj = ResourceManager.GetObject("GATO 5", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GATO_6 {
+            get {
+                object obj = ResourceManager.GetObject("GATO 6", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap house__1_ {
             get {
                 object obj = ResourceManager.GetObject("house (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap kari_shea_FilM6ng7VGQ_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("kari-shea-FilM6ng7VGQ-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap koen_eijkelenboom_Qpjl_dXQrD8_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("koen-eijkelenboom-Qpjl_dXQrD8-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap long_ma_hxEAE88Onv0_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("long-ma-hxEAE88Onv0-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap matthew_larkin_bBHT2sePOnY_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("matthew-larkin-bBHT2sePOnY-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap mike_stimpson_re6oXuTdMHQ_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("mike-stimpson-re6oXuTdMHQ-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap philippine_fitamant_KX33JWMtcDI_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("philippine-fitamant-KX33JWMtcDI-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap sandra_lind_niCN2DhTdlI_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("sandra-lind-niCN2DhTdlI-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap sergey_semin_ff6MD1lIMaQ_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("sergey-semin-ff6MD1lIMaQ-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap tobias_2KZfAwi_0W4_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("tobias-2KZfAwi-0W4-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap tran_mau_tri_tam__81lVsfM4gQ_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("tran-mau-tri-tam--81lVsfM4gQ-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap tran_mau_tri_tam_FbhNdD1ow2g_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("tran-mau-tri-tam-FbhNdD1ow2g-unsplash", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap tugce_besel_tfXfQiW8B2I_unsplash {
+            get {
+                object obj = ResourceManager.GetObject("tugce-besel-tfXfQiW8B2I-unsplash", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

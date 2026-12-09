@@ -33,12 +33,8 @@ namespace ProyectoIntegrador.CentroDeAdopcion
 
         private void buttonAdoptar1_Click(object sender, EventArgs e)
         {
-            ProyectoIntegrador.Formularios.FormSolicitudAdopcion formulario =
-                new ProyectoIntegrador.Formularios.FormSolicitudAdopcion();
 
-            formulario.ShowDialog();
         }
-
         private void button3_Click(object sender, EventArgs e)
         {
 
@@ -50,6 +46,11 @@ namespace ProyectoIntegrador.CentroDeAdopcion
         }
 
         private void button4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox4_Click(object sender, EventArgs e)
         {
 
         }
