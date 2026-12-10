@@ -63,46 +63,6 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap amber_kipp_75715CVEJhI_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("amber-kipp-75715CVEJhI-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap andriyko_podilnyk_RCfi7vgJjUY_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("andriyko-podilnyk-RCfi7vgJjUY-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap anton_kraev_TuU5tODcrzU_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("anton-kraev-TuU5tODcrzU-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap ash_edmonds_Co_hWX_XtEk_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("ash-edmonds-Co_hWX_XtEk-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap clipboard_list {
             get {
                 object obj = ResourceManager.GetObject("clipboard-list", resourceCulture);
@@ -123,9 +83,9 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap edgar_nKC772R_qog_unsplash {
+        internal static System.Drawing.Bitmap GAT001 {
             get {
-                object obj = ResourceManager.GetObject("edgar-nKC772R_qog-unsplash", resourceCulture);
+                object obj = ResourceManager.GetObject("GAT001", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -133,9 +93,9 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap freddie_marriage_iYQC9xWMvw4_unsplash {
+        internal static System.Drawing.Bitmap GAT002 {
             get {
-                object obj = ResourceManager.GetObject("freddie-marriage-iYQC9xWMvw4-unsplash", resourceCulture);
+                object obj = ResourceManager.GetObject("GAT002", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -143,9 +103,9 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap gatito_1 {
+        internal static System.Drawing.Bitmap GAT003 {
             get {
-                object obj = ResourceManager.GetObject("gatito 1", resourceCulture);
+                object obj = ResourceManager.GetObject("GAT003", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -153,9 +113,9 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap gatito_2 {
+        internal static System.Drawing.Bitmap GAT004 {
             get {
-                object obj = ResourceManager.GetObject("gatito 2", resourceCulture);
+                object obj = ResourceManager.GetObject("GAT004", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -163,9 +123,9 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap gatito_3 {
+        internal static System.Drawing.Bitmap GAT005 {
             get {
-                object obj = ResourceManager.GetObject("gatito 3", resourceCulture);
+                object obj = ResourceManager.GetObject("GAT005", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -173,9 +133,9 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap gatito_4 {
+        internal static System.Drawing.Bitmap GAT006 {
             get {
-                object obj = ResourceManager.GetObject("gatito 4", resourceCulture);
+                object obj = ResourceManager.GetObject("GAT006", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -183,9 +143,9 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap GATO_5 {
+        internal static System.Drawing.Bitmap GAT007 {
             get {
-                object obj = ResourceManager.GetObject("GATO 5", resourceCulture);
+                object obj = ResourceManager.GetObject("GAT007", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -193,9 +153,169 @@ namespace ProyectoIntegrador.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap GATO_6 {
+        internal static System.Drawing.Bitmap GAT008 {
             get {
-                object obj = ResourceManager.GetObject("GATO 6", resourceCulture);
+                object obj = ResourceManager.GetObject("GAT008", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT009 {
+            get {
+                object obj = ResourceManager.GetObject("GAT009", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT010 {
+            get {
+                object obj = ResourceManager.GetObject("GAT010", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT011 {
+            get {
+                object obj = ResourceManager.GetObject("GAT011", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT012 {
+            get {
+                object obj = ResourceManager.GetObject("GAT012", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT013 {
+            get {
+                object obj = ResourceManager.GetObject("GAT013", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT014 {
+            get {
+                object obj = ResourceManager.GetObject("GAT014", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT015 {
+            get {
+                object obj = ResourceManager.GetObject("GAT015", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT016 {
+            get {
+                object obj = ResourceManager.GetObject("GAT016", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT017 {
+            get {
+                object obj = ResourceManager.GetObject("GAT017", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT018 {
+            get {
+                object obj = ResourceManager.GetObject("GAT018", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT019 {
+            get {
+                object obj = ResourceManager.GetObject("GAT019", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT020 {
+            get {
+                object obj = ResourceManager.GetObject("GAT020", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT021 {
+            get {
+                object obj = ResourceManager.GetObject("GAT021", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT022 {
+            get {
+                object obj = ResourceManager.GetObject("GAT022", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT023 {
+            get {
+                object obj = ResourceManager.GetObject("GAT023", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GAT024 {
+            get {
+                object obj = ResourceManager.GetObject("GAT024", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -206,126 +326,6 @@ namespace ProyectoIntegrador.Properties {
         internal static System.Drawing.Bitmap house__1_ {
             get {
                 object obj = ResourceManager.GetObject("house (1)", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap kari_shea_FilM6ng7VGQ_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("kari-shea-FilM6ng7VGQ-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap koen_eijkelenboom_Qpjl_dXQrD8_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("koen-eijkelenboom-Qpjl_dXQrD8-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap long_ma_hxEAE88Onv0_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("long-ma-hxEAE88Onv0-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap matthew_larkin_bBHT2sePOnY_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("matthew-larkin-bBHT2sePOnY-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap mike_stimpson_re6oXuTdMHQ_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("mike-stimpson-re6oXuTdMHQ-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap philippine_fitamant_KX33JWMtcDI_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("philippine-fitamant-KX33JWMtcDI-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap sandra_lind_niCN2DhTdlI_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("sandra-lind-niCN2DhTdlI-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap sergey_semin_ff6MD1lIMaQ_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("sergey-semin-ff6MD1lIMaQ-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap tobias_2KZfAwi_0W4_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("tobias-2KZfAwi-0W4-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap tran_mau_tri_tam__81lVsfM4gQ_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("tran-mau-tri-tam--81lVsfM4gQ-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap tran_mau_tri_tam_FbhNdD1ow2g_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("tran-mau-tri-tam-FbhNdD1ow2g-unsplash", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap tugce_besel_tfXfQiW8B2I_unsplash {
-            get {
-                object obj = ResourceManager.GetObject("tugce-besel-tfXfQiW8B2I-unsplash", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

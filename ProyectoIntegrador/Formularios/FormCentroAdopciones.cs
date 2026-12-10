@@ -54,5 +54,10 @@ namespace ProyectoIntegrador.CentroDeAdopcion
         {
 
         }
+
+        private void flpGatosfondo_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

@@ -522,6 +522,7 @@
             flpGatosfondo.Padding = new Padding(10);
             flpGatosfondo.Size = new Size(1150, 600);
             flpGatosfondo.TabIndex = 5;
+            flpGatosfondo.Paint += flpGatosfondo_Paint;
             // 
             // flowLayoutPanel4
             // 
